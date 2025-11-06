@@ -1,0 +1,18 @@
+.header{
+  border-bottom: 1px solid #eee;
+  background: white;
+  position: sticky;
+  top: 0;
+  z-index: 50;
+}
+.brand a { display:flex; align-items:center; gap:10px; }
+.logo{
+  font-weight:700;
+  color: var(--brand-red);
+  font-size:20px;
+  letter-spacing:1px;
+}
+.tag { font-size:12px; color:var(--muted); }
+.nav a { margin-left:18px; color:var(--text); font-weight:500; }
+.nav a:hover { color:var(--brand-red); }
+.nav .active { color: var(--brand-red); border-bottom: 2px solid var(--brand-red); padding-bottom:6px; }
